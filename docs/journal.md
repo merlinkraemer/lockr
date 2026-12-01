@@ -1,0 +1,2 @@
+2026-11-23 07:14 orch-worker LOCKLOOP cost: $1.1966 (claude-opus-5-5) — ✅ **Done** - Lockr did not cause the loop. The screen flicker was macOS "Thermal Emergency Sleep": the Mac overheated, so every wake put it straight back to sle [branch fix/lock-loop]
+2026-12-01 touchid-reboot thread: 1.2.2 released 11-25 (watchdog restarts a Touch ID panel that lost focus; debugLog to unified log). Installed on the Mac, nothing in flight. Handoff: ~/dev/pm/handoff/lockr.md
