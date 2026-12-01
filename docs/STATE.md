@@ -1,5 +1,8 @@
 # Lockr state
 
+Stage: iced (Merlin 2026-12-02). Mac-only project; Merlin now works on Omarchy daily.
+Latest release 1.2.2 works, including Touch ID after a reboot. Nothing open.
+
 ## Touch ID dead after a reboot (2026-11-24/25)
 
 Symptom: after the Mac restarted (~13:30 WITA, 24 Nov) the sensor was ignored on
