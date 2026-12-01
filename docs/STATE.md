@@ -30,6 +30,8 @@ Verified: fix build (Developer ID signed, Accessibility grant carried over) unlo
 by Touch ID in a test lock; trace lines appear in the unified log. The post-reboot
 case itself is not reproduced; next reboot, check the log above if it recurs.
 
+Confirmed 2026-12-01: Touch ID works on the Lockr curtain after a reboot with 1.2.2.
+
 Workaround without the fix: restart the agent
 (`launchctl kickstart -k gui/$(id -u)/com.merlinkraemer.lockr.agent`).
 
