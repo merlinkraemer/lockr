@@ -47,3 +47,7 @@ Notarization uses the `bounce-notary` keychain profile. Codesign and notarytool
 need the unlocked login keychain, so over ssh they run as a GUI-session launchd job
 (`~/lockr-debug/gui.sh <tag> <cmd>`). gh is not installed on the Mac; tag, release
 and cask push were done from dev.
+
+Mac access (since 2026-12-02): the Mac (mpb) is online only while booted into
+macOS. Headless Mac jobs go to mac-queue and wait; hands-on steps (test locks,
+installs, release/notarize) go to `~/dev/pm/mac-needs.md` for a batched Mac session.
